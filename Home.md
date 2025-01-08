@@ -1,5 +1,6 @@
 # Mecatrónica 2024-2025
-Repositorio de la asignatura de Mecatrónica
+
+¡Bienvenidos a la wiki de la asignatura de Mecatrónica!
 
 En este blog se exponen todos los trabajos realizados durante el curso y cómo se fueron superando las distintas pruebas de la asignatura.
 
